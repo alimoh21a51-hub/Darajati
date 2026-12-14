@@ -1,0 +1,44 @@
+plugins { id 'com.android.application' }
+dependencies { implementation 'androidx.activity:activity:1.11.0' }
+
+android {
+    namespace 'com.darajati.app'
+    compileSdk 36
+    buildFeatures { buildConfig true }
+    defaultConfig {
+        applicationId 'com.darajati.app'
+        minSdk 26
+        targetSdk 36
+        versionCode 13
+        versionName '1.0'
+        buildConfigField 'String', 'APP_URL', '"https://darajati.up.railway.app/"'
+    }
+    signingConfigs {
+        release {
+            def signingFile = System.getenv('DARAJATI_KEYSTORE')
+            if (signingFile) {
+                storeFile rootProject.file(signingFile)
+                storePassword System.getenv('DARAJATI_STORE_PASSWORD')
+                keyAlias 'darajati'
+                keyPassword System.getenv('DARAJATI_STORE_PASSWORD')
+            }
+        }
+    }
+    buildTypes {
+        release { signingConfig signingConfigs.release; minifyEnabled false; debuggable false }
+        debug {
+            applicationIdSuffix '.debug'; versionNameSuffix '-debug'
+            if (System.getenv('DARAJATI_ANDROID_QA_URL') == 'http://10.0.2.2:3002/') {
+                buildConfigField 'String', 'APP_URL', '"http://10.0.2.2:3002/"'
+            }
+        }
+    }
+    compileOptions { sourceCompatibility JavaVersion.VERSION_17; targetCompatibility JavaVersion.VERSION_17 }
+    lint { abortOnError true; checkReleaseBuilds true }
+}
+
+tasks.configureEach {
+    if (name == 'validateSigningRelease') {
+        doFirst { if (!System.getenv('DARAJATI_KEYSTORE') || !System.getenv('DARAJATI_STORE_PASSWORD')) throw new GradleException('Release signing credentials must be supplied by the private local signing script.') }
+    }
+}

@@ -1,0 +1,81 @@
+{
+  "name": "react-example",
+  "private": true,
+  "version": "1.0.13",
+  "type": "module",
+  "scripts": {
+    "dev": "node --require ./scripts/node-os-compat.cjs ./node_modules/tsx/dist/cli.mjs server.ts",
+    "start": "node build/server.mjs --production",
+    "build": "node scripts/build-client.mjs && node scripts/build-server.mjs",
+    "build:single": "node scripts/build-client.mjs --single",
+    "preview": "vite preview",
+    "clean": "rm -rf dist server.js",
+    "lint": "tsc --noEmit",
+    "backup": "node scripts/backup-supabase.mjs",
+    "test:production": "node scripts/test-integrated.mjs",
+    "prepare:upload": "node scripts/prepare-upload.mjs",
+    "backup:legacy": "node scripts/backup.mjs",
+    "qa:prepare": "node scripts/prepare-qa.mjs",
+    "verify:migration": "node scripts/verify-migration.mjs",
+    "test:offline": "node scripts/test-offline-navigation.mjs",
+    "test:connectivity": "node scripts/test-connectivity.mjs",
+    "test:security:controls": "node --require ./scripts/node-os-compat.cjs --import tsx scripts/test-security-controls.mjs",
+    "test:security:api": "node --require ./.test-production/local-dns-fallback.cjs scripts/test-security-api.mjs after --existing",
+    "test:security:workflows": "node --require ./.test-production/local-dns-fallback.cjs scripts/test-security-workflows.mjs",
+    "admin:recovery": "node scripts/admin-recovery.mjs"
+  },
+  "dependencies": {
+    "@google/genai": "^2.4.0",
+    "@supabase/supabase-js": "^2.119.2",
+    "@tailwindcss/vite": "^4.3.3",
+    "@types/better-sqlite3": "^9.6.0",
+    "@types/multer": "^2.3.0",
+    "@vitejs/plugin-react": "6.3.0",
+    "compression": "^1.8.2",
+    "dotenv": "^17.2.3",
+    "express": "^4.21.2",
+    "lucide-react": "^0.546.0",
+    "mediainfo.js": "0.3.9",
+    "motion": "^12.23.24",
+    "multer": "^2.5.0",
+    "pg": "^8.23.1",
+    "react": "^19.0.1",
+    "react-dom": "^19.0.1",
+    "sharp": "^0.35.6",
+    "vite": "8.3.8",
+    "web-push": "^3.6.7",
+    "workbox-core": "^7.4.1",
+    "workbox-expiration": "^7.4.1",
+    "workbox-precaching": "^7.4.1",
+    "workbox-routing": "^7.4.1",
+    "workbox-strategies": "^7.4.1"
+  },
+  "devDependencies": {
+    "@types/compression": "^1.8.1",
+    "@types/express": "^4.17.21",
+    "@types/node": "^22.14.0",
+    "@types/pg": "^8.23.1",
+    "@types/react": "^19.3.0",
+    "@types/react-dom": "^19.3.0",
+    "@types/web-push": "^3.6.4",
+    "autoprefixer": "^10.4.21",
+    "esbuild": "0.28.2",
+    "playwright": "^1.65.1",
+    "tailwindcss": "^4.3.3",
+    "tsx": "^4.21.0",
+    "typescript": "^5.9.3",
+    "vite-plugin-pwa": "^2.0.0",
+    "yaml": "^2.9.1"
+  },
+  "engines": {
+    "node": ">=22.12.0 <25"
+  },
+  "optionalDependencies": {
+    "better-sqlite3": "^13.2.0"
+  },
+  "overrides": {
+    "cross-spawn": "7.1.0",
+    "glob": "15.0.0",
+    "minimatch": "11.0.10"
+  }
+}

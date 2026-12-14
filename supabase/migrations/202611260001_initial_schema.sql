@@ -1,0 +1,3 @@
+-- Superseded before first application.
+-- The authoritative SQLite-compatible PostgreSQL schema is 202611290001_runtime_schema.sql.
+-- The original proposal is retained in the private pre-migration source backup.

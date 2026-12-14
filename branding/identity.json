@@ -1,0 +1,175 @@
+{
+  "source": "official-logo-transparent.png",
+  "sourceSha256": "629d8dbcae17ec44024c0c674665ba4e7121d4a342d6e6a5e443fd0fb1b93859",
+  "referenceOriginal": "official-logo-original.png",
+  "referenceOriginalUnmodified": true,
+  "backgroundRemoved": true,
+  "noCropping": true,
+  "iconBackground": "#F4F6F9",
+  "adaptiveCanvasDp": 108,
+  "adaptiveSafeCircleDp": 66,
+  "adaptiveSubjectDp": 64,
+  "outputs": [
+    {
+      "path": "public/favicon-16.png",
+      "bytes": 908,
+      "width": 16,
+      "height": 16,
+      "sha256": "a66f00017fc743857e4c6d4d72167bc64e5d0156bbaaf3ba2b0e114d3ffd8a4d"
+    },
+    {
+      "path": "public/favicon-32.png",
+      "bytes": 2658,
+      "width": 32,
+      "height": 32,
+      "sha256": "0f4e85e4378aac615eb82dead7e4045c5d6a37c1508dc2001a1393d1cd698c75"
+    },
+    {
+      "path": "public/favicon-48.png",
+      "bytes": 5119,
+      "width": 48,
+      "height": 48,
+      "sha256": "0dcd6b3679425e5e04b36e41752a935600ab00f09d3d365da14ce582992a17dc"
+    },
+    {
+      "path": "public/pwa-192x192.png",
+      "bytes": 52682,
+      "width": 192,
+      "height": 192,
+      "sha256": "0327917f0cce8d9ddd12970aa115626ff88cf30fcea91826cb462e48704a46c6"
+    },
+    {
+      "path": "public/pwa-512x512.png",
+      "bytes": 314163,
+      "width": 512,
+      "height": 512,
+      "sha256": "655e62379af9435065bdb7e74d685b17eccee30a7deb3433fda44b4345e86bf4"
+    },
+    {
+      "path": "public/pwa-maskable-512x512.png",
+      "bytes": 184278,
+      "width": 512,
+      "height": 512,
+      "sha256": "0c7c4d6726bafc9db7cd48fc63d488558ad3a1035158683796d3b59642f1e674"
+    },
+    {
+      "path": "public/apple-touch-icon.png",
+      "bytes": 47052,
+      "width": 180,
+      "height": 180,
+      "sha256": "da4457aaf97b1428b9f2fc786df830de44588e1a8c97769f732d9e1ef444b774"
+    },
+    {
+      "path": "public/brand/header-mark.webp",
+      "bytes": 16910,
+      "width": 144,
+      "height": 144,
+      "sha256": "8e6cdb98f07e02159d13493ad6a6e47a1807d9e94b7c35b90db6bb05db8963d4"
+    },
+    {
+      "path": "android/app/src/main/res/drawable-nodpi/brand_icon.png",
+      "bytes": 93089,
+      "width": 432,
+      "height": 432,
+      "sha256": "6a49214f49bd1cfdb3b0dcf48666d6b814df251d5f19358f77683caac140c0fa"
+    },
+    {
+      "path": "android/app/src/main/res/drawable-nodpi/brand_splash.png",
+      "bytes": 93089,
+      "width": 432,
+      "height": 432,
+      "sha256": "6a49214f49bd1cfdb3b0dcf48666d6b814df251d5f19358f77683caac140c0fa"
+    },
+    {
+      "path": "android/app/src/main/res/mipmap-mdpi/ic_launcher.png",
+      "bytes": 5117,
+      "width": 48,
+      "height": 48,
+      "sha256": "647f03034b19277fc4dcc26d36a02e3766222695fd5c044f18852c09b92901ea"
+    },
+    {
+      "path": "android/app/src/main/res/mipmap-mdpi/ic_launcher_round.png",
+      "bytes": 4628,
+      "width": 48,
+      "height": 48,
+      "sha256": "6745ed1d00d3c075ea95d5aabb5c029b6b1de183e2a236473f4078461278fe54"
+    },
+    {
+      "path": "android/app/src/main/res/mipmap-hdpi/ic_launcher.png",
+      "bytes": 10193,
+      "width": 72,
+      "height": 72,
+      "sha256": "680cc01cb8d38110b080d74311da3043468e9c42009456be37a3a5bc0870b594"
+    },
+    {
+      "path": "android/app/src/main/res/mipmap-hdpi/ic_launcher_round.png",
+      "bytes": 9154,
+      "width": 72,
+      "height": 72,
+      "sha256": "67f85947e0f27830773c72555f7f2a7e89e75e3f44166ef349ea4b6fd62a7514"
+    },
+    {
+      "path": "android/app/src/main/res/mipmap-xhdpi/ic_launcher.png",
+      "bytes": 16292,
+      "width": 96,
+      "height": 96,
+      "sha256": "4796ee7dbe5305f958aa9e5bf4e274d260583db67962f378a98a4153296473fe"
+    },
+    {
+      "path": "android/app/src/main/res/mipmap-xhdpi/ic_launcher_round.png",
+      "bytes": 14621,
+      "width": 96,
+      "height": 96,
+      "sha256": "a0357df9a736ed49f48371d5d2e78b4f26332dee2d398035291dbcecacf0a8db"
+    },
+    {
+      "path": "android/app/src/main/res/mipmap-xxhdpi/ic_launcher.png",
+      "bytes": 32504,
+      "width": 144,
+      "height": 144,
+      "sha256": "bb18faf5c964b78f383745246fbbca71d04e8016ae2c45fc3473d6d8186e74d1"
+    },
+    {
+      "path": "android/app/src/main/res/mipmap-xxhdpi/ic_launcher_round.png",
+      "bytes": 29305,
+      "width": 144,
+      "height": 144,
+      "sha256": "f77295d582e8905e621a6a6590e8b7d677d429347ab1fd93d02f7996e2f70075"
+    },
+    {
+      "path": "android/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
+      "bytes": 52682,
+      "width": 192,
+      "height": 192,
+      "sha256": "0327917f0cce8d9ddd12970aa115626ff88cf30fcea91826cb462e48704a46c6"
+    },
+    {
+      "path": "android/app/src/main/res/mipmap-xxxhdpi/ic_launcher_round.png",
+      "bytes": 47249,
+      "width": 192,
+      "height": 192,
+      "sha256": "5bd96b77c38c525c50a7c8075c08adc43c826b8ef8978d86c5f9048b90213a0c"
+    },
+    {
+      "path": "release/android/store-assets/google-play-icon-512.png",
+      "bytes": 290482,
+      "width": 512,
+      "height": 512,
+      "sha256": "85c96879d8df7b050c87277fe70d899e8ffa1dd3d552007328bcae33ef977b6f"
+    },
+    {
+      "path": "release/android/store-assets/uptodown-icon-512.png",
+      "bytes": 314163,
+      "width": 512,
+      "height": 512,
+      "sha256": "655e62379af9435065bdb7e74d685b17eccee30a7deb3433fda44b4345e86bf4"
+    },
+    {
+      "path": "release/android/store-assets/official-logo-1024.png",
+      "bytes": 1185558,
+      "width": 1024,
+      "height": 1024,
+      "sha256": "bdd69574e6cf065a1382fe82a2ff8945ac7755abc9872690a6bfb7013e3af0a5"
+    }
+  ]
+}
